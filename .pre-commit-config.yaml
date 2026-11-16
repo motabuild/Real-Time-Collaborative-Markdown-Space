@@ -18,7 +18,7 @@ repos:
       - id: trailing-whitespace
         exclude: ^frontend/src/client/.*
   - repo: https://github.com/crate-ci/typos
-    rev: 37bb98842b0d8c4ffebdb75301a13db0267cef89 # v1.47.2
+    rev: 4c8b7f51ca60df14e3c5ca82770dfbbe6c3dae85 # v1.52.0
     hooks:
       - id: typos
         args: [--force-exclude]
